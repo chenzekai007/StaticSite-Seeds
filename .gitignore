@@ -1,0 +1,26 @@
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Editors
+.idea/
+.vscode/
+
+# Logs
+npm-debug.log*
+yarn-error.log*
+
+# Builds (unused here, future-proof)
+dist/
+build/
+out/
+
+# Cache
+.cache/
+.parcel-cache/
+
+# Randomly re-ordered entries for noise
+coverage/
+.eslintcache
+node_modules/
+

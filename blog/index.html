@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>StaticSite Seeds – Blog</title>
+  <link rel="stylesheet" href="../assets/styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <a href="../landing/index.html">Landing</a>
+        <a href="../docs/index.html">Docs</a>
+        <a href="../blog/index.html" class="active">Blog</a>
+        <button class="btn" onclick="Theme.toggle()">Toggle theme</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Blog</h1>
+    <div class="grid">
+      <article class="card">
+        <h3><a href="post.html">Hello, Seeds</a></h3>
+        <p class="muted">A tiny intro post.</p>
+      </article>
+    </div>
+  </main>
+  <footer>
+    <div class="container"><p class="muted">RSS later</p></div>
+  </footer>
+  <script src="../utils/theme.js"></script>
+  <script>document.querySelector('a[href$="blog/index.html"]').classList.add('active')</script>
+</body>
+</html>
+

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>StaticSite Seeds – Docs</title>
+  <link rel="stylesheet" href="../assets/styles.css" />
+  <style>
+    .layout { display: grid; grid-template-columns: 220px 1fr; gap: 16px; }
+    aside { position: sticky; top: 12px; align-self: start; }
+    aside a { display:block; margin: 6px 0; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <a href="../landing/index.html">Landing</a>
+        <a href="../docs/index.html" class="active">Docs</a>
+        <a href="../blog/index.html">Blog</a>
+        <button class="btn" onclick="Theme.toggle()">Toggle theme</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container layout">
+    <aside class="card">
+      <strong>Guides</strong>
+      <a href="#getting-started">Getting started</a>
+      <a href="#customize">Customize</a>
+      <a href="#deploy">Deploy</a>
+    </aside>
+    <article class="card">
+      <h1 id="getting-started">Getting started</h1>
+      <p>Open any folder and load <code>index.html</code> in your browser.</p>
+      <h2 id="customize">Customize</h2>
+      <p>Edit <code>assets/styles.css</code> to tweak colors, radius, or spacing.</p>
+      <h2 id="deploy">Deploy</h2>
+      <p>Upload this folder to any static host (GitHub Pages, Netlify, S3).</p>
+    </article>
+  </main>
+
+  <footer>
+    <div class="container"><p class="muted">Docs are WIP</p></div>
+  </footer>
+  <script src="../utils/theme.js"></script>
+  <script>document.querySelector('a[href$="docs/index.html"]').classList.add('active')</script>
+</body>
+</html>
+
