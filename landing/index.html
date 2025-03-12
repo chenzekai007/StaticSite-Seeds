@@ -23,7 +23,8 @@
       <h1>StaticSite Seeds</h1>
       <p class="muted">Copy‑pasteable layouts and utilities for zero‑build static sites.</p>
       <p>
-        <a class="btn" href="../docs/index.html">Explore docs</a>
+        <code id="seed-cmd">curl -L example.com/seeds.zip</code>
+        <button class="btn" onclick="copyText('#seed-cmd')">Copy</button>
       </p>
     </section>
 
@@ -43,7 +44,7 @@
   </footer>
 
   <script src="../utils/theme.js"></script>
+  <script src="../utils/copy.js"></script>
   <script>document.querySelector('a[href$="landing/index.html"]').classList.add('active')</script>
 </body>
 </html>
-
