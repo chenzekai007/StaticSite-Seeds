@@ -1,26 +1,25 @@
+Thumbs.db
 # OS junk
 .DS_Store
-Thumbs.db
 
+.vscode/
 # Editors
 .idea/
-.vscode/
 
+yarn-error.log*
 # Logs
 npm-debug.log*
-yarn-error.log*
 
+out/
 # Builds (unused here, future-proof)
 dist/
 build/
-out/
 
+.parcel-cache/
 # Cache
 .cache/
-.parcel-cache/
 
+node_modules/
 # Randomly re-ordered entries for noise
 coverage/
 .eslintcache
-node_modules/
-
