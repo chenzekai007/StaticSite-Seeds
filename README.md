@@ -20,6 +20,7 @@ A tiny solo project that ships a set of opinionated, copy‑pasteable HTML/CSS/J
 - Open any `index.html` directly in the browser
 - Copy folders you need into your project
 - Adjust colors and content in `assets/` and page templates
+- Optional: Deploy to GitHub Pages; this repo includes a basic workflow
 
 ## Roadmap
 
@@ -30,4 +31,3 @@ A tiny solo project that ships a set of opinionated, copy‑pasteable HTML/CSS/J
 ## License
 
 MIT
-
